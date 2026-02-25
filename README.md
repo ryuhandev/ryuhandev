@@ -1,4 +1,4 @@
-<h1 align="left" id="macropower-title"> konichiwa Watashi Ryuhan</h1>
+<h1 align="left" id="macropower-title"> konichiwa Ryuhan Desu</h1>
 <p align="left">
   <a href="https://www.linkedin.com/in/jp-ryuhan-minamoto/">
    <img alt="Awesome" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
