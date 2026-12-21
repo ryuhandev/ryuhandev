@@ -1,13 +1,13 @@
 {
- "key": "1df4f711",
- "stars": 73,
- "contributions": 1467,
- "repos": 96,
+ "key": "580bf818",
+ "stars": 72,
+ "contributions": 1480,
+ "repos": 97,
  "followers": 25,
  "languages": [
   [
    "JavaScript",
-   6171503
+   6745873
   ],
   [
    "Lua",
@@ -116,7 +116,7 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 14,
     "day": 21,
     "today": true
    },
@@ -138,7 +138,7 @@
    "url": "https://github.com/ryuhandev/CaptchaX",
    "text": "All-in-one captcha solver API, Railway-ready",
    "fork": false,
-   "stars": 40,
+   "stars": 39,
    "language": "JavaScript",
    "topics": []
   },
@@ -230,6 +230,15 @@
    "fork": false,
    "stars": 0,
    "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "Rimuru-Base",
+   "url": "https://github.com/ryuhandev/Rimuru-Base",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
    "topics": []
   },
   {
